@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ReferenceGroup xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" ID="4ffafd70-7c91-4be7-9fcf-a109da4ef92f" xmlns="urn:schemas-microsoft-com:xml-wcfservicemap">
+  <ClientOptions>
+    <GenerateAsynchronousMethods>false</GenerateAsynchronousMethods>
+    <GenerateTaskBasedAsynchronousMethod>true</GenerateTaskBasedAsynchronousMethod>
+    <EnableDataBinding>true</EnableDataBinding>
+    <ExcludedTypes />
+    <ImportXmlTypes>false</ImportXmlTypes>
+    <GenerateInternalTypes>false</GenerateInternalTypes>
+    <GenerateMessageContracts>false</GenerateMessageContracts>
+    <NamespaceMappings />
+    <CollectionMappings />
+    <GenerateSerializableTypes>true</GenerateSerializableTypes>
+    <Serializer>Auto</Serializer>
+    <UseSerializerForFaults>true</UseSerializerForFaults>
+    <ReferenceAllAssemblies>true</ReferenceAllAssemblies>
+    <ReferencedAssemblies />
+    <ReferencedDataContractTypes />
+    <ServiceContractMappings />
+  </ClientOptions>
+  <MetadataSources>
+    <MetadataSource Address="http://localhost:8083/ServiceChat" Protocol="http" SourceId="1" />
+  </MetadataSources>
+  <Metadata>
+    <MetadataFile FileName="ServiceChat.disco" MetadataType="Disco" ID="eae7a85b-c29b-4981-95db-111a61f81641" SourceId="1" SourceUrl="http://localhost:8083/ServiceChat?disco" />
+    <MetadataFile FileName="ServiceChat.wsdl" MetadataType="Wsdl" ID="7c75dec4-4769-47f1-87fb-7f5a73d73b15" SourceId="1" SourceUrl="http://localhost:8083/ServiceChat?wsdl" />
+    <MetadataFile FileName="ServiceChat.xsd" MetadataType="Schema" ID="0e621aeb-8995-4245-bb12-acab79f05868" SourceId="1" SourceUrl="http://localhost:8083/ServiceChat?xsd=xsd2" />
+    <MetadataFile FileName="ServiceChat1.xsd" MetadataType="Schema" ID="2eaa1d44-8a6e-44b4-b215-ac179fb49dc2" SourceId="1" SourceUrl="http://localhost:8083/ServiceChat?xsd=xsd3" />
+    <MetadataFile FileName="ServiceChat2.xsd" MetadataType="Schema" ID="fb120a8c-9743-43bc-b27a-4d0713a0647b" SourceId="1" SourceUrl="http://localhost:8083/ServiceChat?xsd=xsd1" />
+    <MetadataFile FileName="ServiceChat3.xsd" MetadataType="Schema" ID="6eb51b9f-ae95-481f-a25a-d46626294f39" SourceId="1" SourceUrl="http://localhost:8083/ServiceChat?xsd=xsd0" />
+  </Metadata>
+  <Extensions>
+    <ExtensionFile FileName="configuration91.svcinfo" Name="configuration91.svcinfo" />
+    <ExtensionFile FileName="configuration.svcinfo" Name="configuration.svcinfo" />
+  </Extensions>
+</ReferenceGroup>

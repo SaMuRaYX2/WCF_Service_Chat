@@ -1,0 +1,9 @@
+<publishData>
+  <publishTarget publishUrl="http://localhost:8080/">
+    <file relUrl="bin/wcf_chat.pdb" publishTime="12/12/2024 14:19:47" />
+    <file relUrl="bin/wcf_chat.dll.config" publishTime="12/06/2024 21:24:31" />
+    <file relUrl="wcf_chat.ServiceChat.svc" publishTime="12/12/2024 19:54:48" />
+    <file relUrl="Web.config" publishTime="12/06/2024 21:24:31" />
+    <file relUrl="bin/wcf_chat.dll" publishTime="12/12/2024 14:19:47" />
+  </publishTarget>
+</publishData>

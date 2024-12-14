@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35431.28
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "wcf_chat", "wcf_chat\wcf_chat.csproj", "{4ABD5BE6-0484-463F-BFF3-F06789FD125B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ChatHost", "ChatHost\ChatHost.csproj", "{0ED20FFA-C4F2-40BD-83CD-C37973D0F05C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ChatClient", "ChatClient\ChatClient.csproj", "{8150CF30-939C-4052-B64D-1058DF6F1F2D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4ABD5BE6-0484-463F-BFF3-F06789FD125B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4ABD5BE6-0484-463F-BFF3-F06789FD125B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4ABD5BE6-0484-463F-BFF3-F06789FD125B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4ABD5BE6-0484-463F-BFF3-F06789FD125B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0ED20FFA-C4F2-40BD-83CD-C37973D0F05C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0ED20FFA-C4F2-40BD-83CD-C37973D0F05C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0ED20FFA-C4F2-40BD-83CD-C37973D0F05C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0ED20FFA-C4F2-40BD-83CD-C37973D0F05C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8150CF30-939C-4052-B64D-1058DF6F1F2D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8150CF30-939C-4052-B64D-1058DF6F1F2D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8150CF30-939C-4052-B64D-1058DF6F1F2D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8150CF30-939C-4052-B64D-1058DF6F1F2D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A5849125-16E3-48D0-93EB-30E6AD5C411B}
+	EndGlobalSection
+EndGlobal
