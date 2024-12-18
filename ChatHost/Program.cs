@@ -72,7 +72,7 @@ namespace ChatHost
     {
         public void KeepConnectionAlive(ServiceHost host)
         {
-            if (host != null)
+            if (host.State == CommunicationState.Closing)
             {
                 try
                 {
